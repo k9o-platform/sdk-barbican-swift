@@ -1,0 +1,6 @@
+# uniffi-generated Swift binding (CI/script-produced from k9o-keep-core ffi-uniffi)
+Sources/K9OBarbican/Generated/*.swift
+# compiled engine, vendored per build (never committed: a test-root build embeds the published TEST root)
+Frameworks/
+.build/
+*.xcodeproj
